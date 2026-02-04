@@ -6,7 +6,26 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="stylesheet" href="./assets/css/trangchu.css">
     <link rel="stylesheet" href="./assets/fonts/themify-icons/themify-icons.css">
-    <title>Document</title>
+    <style>
+        .book-item {
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+
+        .book-item:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+        }
+
+        .book-item img {
+            transition: transform 0.3s ease;
+        }
+
+        .book-item:hover img {
+            transform: scale(1.05);
+        }
+    </style>
+    <title>AyaBook - Cửa hàng sách trực tuyến</title>
 </head>
 
 <body>
@@ -223,6 +242,7 @@
             </div>
         </div>
     </div>
+    <script src="./js/search.js"></script>
 </body>
 
 </html>
